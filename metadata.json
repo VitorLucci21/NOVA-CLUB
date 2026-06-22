@@ -1,0 +1,6 @@
+{
+  "name": "NOVA CLUB©",
+  "description": "Rede premium e hub exclusivo de talentos digitais para creators e influenciadores de alto impacto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
